@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O'zbekiston Respublikasi Konstitutsiyasi — Rasmiy matn va qidiruv portali</title>
+  <meta name="description" content="Yangi tahrirdagi O'zbekiston Respublikasi Konstitutsiyasi: Muqaddima, 6 bo'lim, 28 bob va 155 modda to'liq matni, tezkor qidiruv, saqlash va interaktiv test." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Flag Ribbon -->
+  <div class="flag-ribbon" aria-hidden="true">
+    <span class="flag-blue"></span>
+    <span class="flag-red-thin"></span>
+    <span class="flag-white"></span>
+    <span class="flag-red-thin"></span>
+    <span class="flag-green"></span>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Bosh sahifa">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="7" y="7" width="26" height="26" rx="2" transform="rotate(45 20 20)" stroke="currentColor" stroke-width="1.75"/>
+            <rect x="7" y="7" width="26" height="26" rx="2" stroke="currentColor" stroke-width="1.75"/>
+            <circle cx="20" cy="20" r="6" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">O'zbekiston Konstitutsiyasi</span>
+          <span class="brand-sub">Yangi tahrir • 2023</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Asosiy menyu">
+        <a href="#reader" class="nav-link">Matn va qidiruv</a>
+        <a href="#history" class="nav-link">Tarix va faktlar</a>
+        <button type="button" id="openQuizBtn" class="nav-btn">Viktorina</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="bookmarksFilterBtn" class="icon-pill-btn" title="Saqlangan moddalar">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span id="bookmarkCountBadge" class="badge">0</span>
+        </button>
+
+        <div class="font-controls" role="group" aria-label="Shrift o'lchami">
+          <button type="button" data-font="sm" class="font-btn" title="Kichik shrift">A-</button>
+          <button type="button" data-font="md" class="font-btn active" title="O'rta shrift">A</button>
+          <button type="button" data-font="lg" class="font-btn" title="Katta shrift">A+</button>
+        </div>
+
+        <button type="button" id="themeToggleBtn" class="icon-btn" title="Tungi/Kunduzgi rejim" aria-label="Mavzuni almashtirish">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button type="button" id="mobileTocBtn" class="icon-btn mobile-only" title="Mundarija" aria-label="Mundarijani ochish">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18M3 6h18M3 18h18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        8-dekabr — O'zbekiston Respublikasi Konstitutsiyasi kuni
+      </div>
+      <h1 class="hero-title">O'zbekiston Respublikasining Konstitutsiyasi</h1>
+      <p class="hero-subtitle">
+        2023-yil 30-aprel kuni o‘tkazilgan umumxalq referendumida qabul qilingan yangi tahrirdagi Asosiy Qonun.
+        Inson, uning hayoti, erkinligi, sha’ni va qadr-qimmati — oliy qadriyat.
+      </p>
+
+      <!-- Hero Search Box -->
+      <div class="hero-search-wrap">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.35-4.35"/>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Modda raqami (masalan: 29) yoki kalit so'z yozing (masalan: ta'lim, sud, mulk)..."
+            autocomplete="off"
+          />
+          <kbd class="kbd-hint">/</kbd>
+          <button type="button" id="clearSearchBtn" class="clear-btn hidden" aria-label="Qidiruvni tozalash">✕</button>
+        </div>
+
+        <div class="quick-tags">
+          <span>Tezkor qidiruv:</span>
+          <button type="button" class="tag-btn" data-query="1">1-modda</button>
+          <button type="button" class="tag-btn" data-query="ta'lim">Ta'lim</button>
+          <button type="button" class="tag-btn" data-query="so'z erkinligi">So'z erkinligi</button>
+          <button type="button" class="tag-btn" data-query="oila">Oila</button>
+          <button type="button" class="tag-btn" data-query="sud">Sud hokimiyati</button>
+          <button type="button" class="tag-btn" data-query="154">154-modda</button>
+        </div>
+      </div>
+
+      <!-- Key Metrics -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">6</div>
+          <div class="stat-label">Bo'lim</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">28</div>
+          <div class="stat-label">Bob</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">155</div>
+          <div class="stat-label">Modda</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">1992 / 2023</div>
+          <div class="stat-label">Qabul va yangi tahrir</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Reader Workspace -->
+  <main id="reader" class="container reader-layout">
+    <!-- Left Sidebar: Table of Contents -->
+    <aside id="tocSidebar" class="toc-sidebar" aria-label="Konstitutsiya mundarijasi">
+      <div class="toc-header">
+        <h2>Mundarija</h2>
+        <button type="button" id="closeTocBtn" class="icon-btn mobile-only" aria-label="Mundarijani yopish">✕</button>
+      </div>
+
+      <div class="jump-box">
+        <label for="jumpArticleInput" class="sr-only">Moddaga o'tish</label>
+        <input type="number" id="jumpArticleInput" min="1" max="155" placeholder="Modda № (1–155)" />
+        <button type="button" id="jumpArticleBtn">O'tish</button>
+      </div>
+
+      <nav id="tocList" class="toc-list"></nav>
+    </aside>
+
+    <div id="tocBackdrop" class="toc-backdrop hidden"></div>
+
+    <!-- Main Articles Area -->
+    <section class="reader-content">
+      <!-- Section Filter Tabs & Status -->
+      <div class="reader-toolbar">
+        <div id="sectionTabs" class="section-tabs" role="tablist" aria-label="Bo'limlar filtri"></div>
+        <div class="toolbar-meta">
+          <span id="resultsStatus" class="results-status">Jami 155 ta modda ko'rsatilmoqda</span>
+          <button type="button" id="printBtn" class="outline-btn" title="Chop etish">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 6 2 18 2 18 9"/>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+              <rect x="6" y="14" width="12" height="8"/>
+            </svg>
+            Chop etish
+          </button>
+        </div>
+      </div>
+
+      <!-- Rendered Constitution Articles -->
+      <div id="articlesContainer" class="articles-container font-md"></div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon">🔍</div>
+        <h3>Hech narsa topilmadi</h3>
+        <p>Qidiruv so'zini o'zgartirib ko'ring yoki filtrni tozalang.</p>
+        <button type="button" id="resetFiltersBtn" class="primary-btn">Barcha moddalarni ko'rsatish</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- History & Key Pillars Section -->
+  <section id="history" class="history-section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Tarixiy sanalar va asosiy tamoyillar</h2>
+        <p>O'zbekiston Konstitutsiyasining shakllanishi va 2023-yilgi yangilanishning bosh g'oyalari</p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <div class="pillar-year">1992-yil 8-dekabr</div>
+          <h3>Ilk Konstitutsiya qabul qilindi</h3>
+          <p>O'zbekiston Respublikasi Oliy Kengashining XII chaqiriq XI sessiyasida mustaqil O'zbekistonning birinchi Konstitutsiyasi qabul qilindi.</p>
+        </article>
+        <article class="pillar-card">
+          <div class="pillar-year">2023-yil 30-aprel</div>
+          <h3>Umumxalq referendumi</h3>
+          <p>Fuqarolarning umumxalq ovoz berishi orqali yangi tahrirdagi Konstitutsiya qabul qilinib, moddalar soni 128 tadan 155 taga yetkazildi.</p>
+        </article>
+        <article class="pillar-card">
+          <div class="pillar-year">2023-yil 1-may</div>
+          <h3>Yangi tahrir kuchga kirdi</h3>
+          <p>O'zbekiston suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat ekani 1-moddada mustahkamlab qo'yildi va bu qoida qayta ko'rib chiqilmasligi belgilandi.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>O'zbekiston Respublikasi Konstitutsiyasi portali</strong>
+        <p>Matn manbasi: <a href="https://constitution.uz" target="_blank" rel="noopener noreferrer">constitution.uz</a> — rasmiy yangi tahrir asosida.</p>
+      </div>
+      <div class="footer-actions">
+        <a href="#top" class="outline-btn">Yuqoriga ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Quiz Modal -->
+  <div id="quizModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="quizModalTitle">
+    <div class="modal-backdrop" id="quizBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="quizModalTitle">Konstitutsiya bo'yicha viktorina</h2>
+          <p class="modal-sub">Asosiy qonun bo'yicha bilimingizni sinab ko'ring</p>
+        </div>
+        <button type="button" id="closeQuizBtn" class="icon-btn" aria-label="Yopish">✕</button>
+      </div>
+      <div id="quizBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+ <script src="./js.js"></script>
+  <script src="./sicrip.js"></script>
+ 
+</body>
+</html>
